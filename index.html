@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APEX SIGNAL AI</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #070B12; color: #E8EEF6; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    .mark { letter-spacing: 0.18em; color: #F59E0B; font-size: 13px; }
+    h1 { font-size: 40px; margin: 8px 0 12px; }
+    p, li { line-height: 1.5; color: #C5D0E0; }
+    a { color: #67E8F9; }
+    .card { background: #101722; border: 1px solid #1C2838; border-radius: 16px; padding: 20px; margin: 20px 0; }
+    .download { display: inline-block; background: #F59E0B; color: #070B12; text-decoration: none; font-weight: 700; padding: 12px 18px; border-radius: 999px; }
+    .muted { color: #93A0B5; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark">SIGNAL ONLY</div>
+    <h1>APEX SIGNAL AI</h1>
+    <p>Research signals for forex, metals, indices, commodities and crypto. The app never places orders and never connects to a broker account.</p>
+    <div class="card">
+      <p><a class="download" id="download" href="https://github.com/BLESSING1-AI/Apex-signal-ai-releases/releases/latest">Download latest</a></p>
+      <p class="muted" id="version">Checking the latest published version…</p>
+    </div>
+    <div class="card">
+      <h2>Install</h2>
+      <ol>
+        <li>Download the APK on the Android phone.</li>
+        <li>Open the downloaded file.</li>
+        <li>If Android asks, allow installs from the browser or file app. This is the Install unknown apps setting.</li>
+        <li>Confirm the package installer. APEX SIGNAL AI never installs an update silently.</li>
+        <li>On first launch, read and accept the risk disclaimer.</li>
+      </ol>
+      <p>The release package is <code>com.apexsignal.ai</code>. If an older build of that package was signed with a different key, uninstall it once before installing this release.</p>
+    </div>
+    <div class="card">
+      <h2>Risk disclaimer</h2>
+      <p>APEX SIGNAL AI is not financial advice. Trading involves a substantial risk of loss. Past performance, including backtests and the live journal, does not guarantee future results. The optional AI Analyst can only lower a score or veto a setup, and it can be wrong. You remain responsible for every decision.</p>
+      <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a></p>
+    </div>
+    <p>
+      <a href="https://www.instagram.com/blessing_2reall">Instagram</a>
+      ·
+      <a href="https://www.tiktok.com/@blessing_2reall">TikTok</a>
+    </p>
+    <p class="muted">© 2026 Blessing Rinoko Makaringe. All rights reserved.</p>
+  </main>
+  <script>
+    fetch("latest.json").then(function (response) { return response.json(); }).then(function (manifest) {
+      var link = document.getElementById("download");
+      link.href = manifest.apkUrl;
+      document.getElementById("version").textContent = "Latest version " + manifest.versionName + " (versionCode " + manifest.versionCode + "). SHA-256 " + manifest.sha256;
+    }).catch(function () {
+      document.getElementById("version").textContent = "Open the latest GitHub release if the direct download is unavailable.";
+    });
+  </script>
+</body>
+</html>
