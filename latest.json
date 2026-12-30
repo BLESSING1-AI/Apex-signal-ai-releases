@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/BLESSING1-AI/Apex-signal-ai-releases/releases/download/v1.1.0/apex-signal-ai-v1.1.0.apk",
-  "sha256": "eddfc04b18f3645681dd574196167052343e2a49a9eadef88974d0e584b48908",
-  "changelog": "APEX SIGNAL AI 1.1.0. Signal-only research signals. Not financial advice.",
+  "versionCode": 9,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/BLESSING1-AI/Apex-signal-ai-releases/releases/download/v1.1.1/apex-signal-ai-v1.1.1.apk",
+  "sha256": "53f96cdf1aaff990e15eee79f361599b790fd8fbd3a43cde7752c8268fc91168",
+  "changelog": "1.1.1: Copy & Open MT5, short ticket, and per-field copy chips. Emulator UI tests pending. Signal-only. Not financial advice.",
   "minSupported": 8
 }
