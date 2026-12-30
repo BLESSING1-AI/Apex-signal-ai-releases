@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/BLESSING1-AI/Apex-signal-ai-releases/releases/download/v1.2.0/apex-signal-ai-v1.2.0.apk",
-  "sha256": "8a422ee778874966b03e6ad0f38ca56a2c2185155d75fff167eb8d50c7eb1dfa",
-  "changelog": "1.2.0: news blackout, weekly report, backup/restore, widget, trade-management alerts, and site-build Auto-Pilot calibration. Auto-Pilot is unverified on real MT5 until the owner calibrates on a tablet. Emulator UI tests pending. Not financial advice.",
+  "versionCode": 11,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/BLESSING1-AI/Apex-signal-ai-releases/releases/download/v1.3.0/apex-signal-ai-v1.3.0.apk",
+  "sha256": "facbdbca9f2cc9d457bd43292fa428a7cca796c7445aef7a7a4074161a652f33",
+  "changelog": "1.3.0: walk-forward per-symbol configs and a stricter Live gate. Holdout from 2025-12-01 was not used for selection. Not financial advice.",
   "minSupported": 8
 }
